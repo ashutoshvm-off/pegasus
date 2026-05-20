@@ -1,0 +1,6 @@
+{
+  "name": "Pegasus Aerospace",
+  "description": "Pegasus autonomous logistical drone orchestration platform and telemetry control dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
